@@ -524,8 +524,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f2b102f6e24aee04fa1958d2bd992c42, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BattleLog
-  damages: 3f420f0090d003003f420f0020a10700
-  criticalLine: 300000
+  damages: b0040000ac0d000020030000e02e0000ac0d0000b6030000
+  criticalLine: 3000
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

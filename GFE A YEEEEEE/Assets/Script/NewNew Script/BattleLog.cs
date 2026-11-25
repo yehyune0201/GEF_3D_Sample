@@ -27,16 +27,19 @@ public class BattleLog : MonoBehaviour
 
             if (damage >= criticalLine)
             {
-                criticals.Add("치명타 ");
-                Debug.Log("치명타 " + damage);
+                criticals.Add("치명타 " + damage);
             }
 
         }
 
         Debug.Log("총 데미지 " + totalDamage);
 
-        //criticals.Add("치명타 "); 이게 있음 치명타가 한 번 더 들어간게 되는 듯 하다.
-        Debug.Log(criticals[0] + criticals.Count + " 회");
+        Debug.Log("치명타 " + criticals.Count + " 회");
+
+        foreach (string damage in criticals)
+        {
+            Debug.Log(damage);
+        }
     }
 
 
