@@ -357,6 +357,9 @@ GameObject:
   - component: {fileID: 1823957755}
   - component: {fileID: 1823957756}
   - component: {fileID: 1823957757}
+  - component: {fileID: 1823957760}
+  - component: {fileID: 1823957759}
+  - component: {fileID: 1823957758}
   m_Layer: 0
   m_Name: Tester
   m_TagString: Untagged
@@ -526,6 +529,49 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BattleLog
   damages: b0040000ac0d000020030000e02e0000ac0d0000b6030000
   criticalLine: 3000
+--- !u!114 &1823957758
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1823957746}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f81ced9437938884aaaeb7508f5b52ec, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Battle
+  heroHp: 100
+  heroAttack: 30
+  heroDefense: 10
+  monsterHp: 80
+  monsterAttack: 25
+  monsterDefense: 5
+--- !u!114 &1823957759
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1823957746}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 562d4de58c4dfae47b6965e14cc104e0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Lesson12
+  gold: 100
+--- !u!114 &1823957760
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1823957746}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b025e4b3a5aaaf74092152be71c2c292, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FunctionPractice
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
