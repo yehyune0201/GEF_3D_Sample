@@ -541,11 +541,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f81ced9437938884aaaeb7508f5b52ec, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Battle
-  heroHp: 50
-  heroAttack: 20
-  heroDefense: 0
-  monsterHp: 200
-  monsterAttack: 30
+  heroHp: 100
+  heroAttack: 30
+  heroDefense: 10
+  monsterHp: 80
+  monsterAttack: 25
   monsterDefense: 5
 --- !u!114 &1823957759
 MonoBehaviour:

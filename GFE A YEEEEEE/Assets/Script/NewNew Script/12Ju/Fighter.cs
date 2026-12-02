@@ -1,3 +1,4 @@
+using System.Threading;
 using UnityEngine;
 
 public class Fighter
@@ -16,12 +17,17 @@ public class Fighter
     }
     public int GetDamageTo(Fighter target)
     {
-        return 0; 
+        return this.attack - target.defense;
     }
 
     public void TakeDamage(int damage)
     {
         this.hp -= damage;
+
+        if (this.hp < 0)
+        {
+            this.hp = 0;
+        }
     }
 
     public bool IsDead()
